@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>建鋮工程有限公司 | 高雄水電工程、老屋翻修、高空作業專業推薦</title>
+
+    <meta name="description" content="建鋮工程深耕高雄，提供專業水電工程、老屋翻修、防水抓漏、景觀園藝及高空作業。具備乙級電匠與工地主任證照，給您最安心的施工品質。">
+
+    <meta name="keywords" content="建鋮工程, 高雄水電維修, 高雄老屋翻修, 高雄高空作業, 高雄防水工程, 高雄園藝維護, 高雄貨櫃屋建置, 高雄外牆拉皮, 高雄建築修繕">
+
+    <link rel="canonical" href="https://jcheng-eng.com/" />
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&family=Noto+Sans+TC:wght@300;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "建鋮工程有限公司",
+  "alternateName": "JIAN CHENG ENGINEERING CO., LTD.",
+  "image": "https://jcheng-eng.com/logo.png", 
+  "@id": "https://jcheng-eng.com",
+  "url": "https://jcheng-eng.com",
+  "telephone": "+886-7-398-5633",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "自強一路22號3樓之1",
+    "addressLocality": "前金區",
+    "addressRegion": "高雄市",
+    "postalCode": "801",
+    "addressCountry": "TW"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 22.6288,
+    "longitude": 120.2930
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "opens": "08:30",
+    "closes": "17:30"
+  },
+  "sameAs": [
+    "https://www.1111.com.tw/corp/73561001/"
+  ],
+  "description": "建鋮工程深耕高雄，提供專業水電工程、老屋翻新翻修、建築修繕、外牆清洗、防鳥網防墜網安裝、景觀園藝、高空作業、屋頂修繕及鐵皮浪板修繕。具備乙級電匠與工地主任證照，給您最安心的施工品質。",
+  "areaServed": {
+    "@type": "City",
+    "name": "高雄市"
+  }
+}
+</script>
+
+    <style>
+        :root {
+            --navy: #002344;
+            --navy-light: #003261;
+            --hermes: #E65427;
+            --white: #FFFFFF;
+            --font-design: 'Noto Serif TC', serif;
+            --font-sans: 'Noto Sans TC', sans-serif;
+        }
+
+        html { scroll-snap-type: y mandatory; scroll-behavior: smooth; }
+        body { font-family: var(--font-sans); margin: 0; background: var(--navy); color: var(--white); -ms-overflow-style: none; scrollbar-width: none; font-weight: 300; }
+        body::-webkit-scrollbar { display: none; }
+
+        /* --- 導覽列 --- */
+        nav { 
+            background: rgba(0, 35, 68, 0.95); 
+            display: flex; 
+            justify-content: center; 
+            gap: 1.2rem; 
+            padding: 0.8rem; 
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            z-index: 1000; 
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            backdrop-filter: blur(15px);
+        }
+
+        .nav-btn {
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .nav-btn .zh { font-size: 0.85rem; color: var(--white); font-weight: 700; letter-spacing: 1px; }
+        .nav-btn .line { width: 15px; height: 1px; background: rgba(255,255,255,0.3); margin: 3px 0; }
+        .nav-btn .en { font-size: 0.55rem; color: rgba(255,255,255,0.5); text-transform: uppercase; }
+
+        .nav-btn:hover .zh, .nav-btn:hover .en { color: var(--hermes); }
+        .nav-btn:hover .line { width: 100%; background: var(--hermes); }
+
+        /* --- 區塊通用樣式 --- */
+        header, section, #contact-box {
+            min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center;
+            scroll-snap-align: start; padding: 5rem 1.5rem; position: relative; overflow: hidden;
+            background: var(--navy); box-sizing: border-box;
+        }
+
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 1s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        .container { max-width: 1100px; width: 100%; margin: auto; }
+        
+        .section-title-wrap { width: 100%; margin-bottom: 3rem; display: flex; align-items: center; gap: 15px; }
+        .section-title { font-family: var(--font-design); font-size: 2.4rem; color: var(--white); white-space: nowrap; letter-spacing: 3px; }
+        .title-line { height: 1px; background: rgba(255,255,255,0.1); flex-grow: 1; }
+
+        /* --- 首頁 Header --- */
+        header { background: radial-gradient(circle at center, var(--navy-light) 0%, var(--navy) 100%); }
+        .hero-wrap { text-align: center; display: inline-flex; flex-direction: column; align-items: center; width: 100%; }
+
+        header h1 { 
+            font-family: var(--font-design); font-size: clamp(1.8rem, 8vw, 3.8rem); 
+            color: var(--white); margin: 0; font-weight: 700; 
+            width: 100%; max-width: 700px; 
+            display: flex; justify-content: space-between; 
+        }
+        header p.en-name { 
+            color: var(--hermes); font-weight: 500; font-size: clamp(0.6rem, 3vw, 1.15rem); 
+            margin-top: 1.5rem; width: 100%; max-width: 700px; 
+            display: flex; justify-content: space-between; 
+            letter-spacing: 0;
+        }
+
+        /* --- 五大服務卡片樣式 --- */
+        .hero-services-grid, .services-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+            width: 100%;
+            max-width: 1100px;
+            margin-top: 3rem;
+        }
+        .hero-card, .card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 2rem 0.5rem;
+            transition: 0.4s;
+            cursor: pointer;
+            text-align: center;
+        }
+        .hero-card:hover, .card:hover { 
+            background: rgba(230, 84, 39, 0.15); 
+            border-color: var(--hermes); 
+            transform: translateY(-8px); 
+        }
+        .hero-card .icon, .card .icon { 
+            font-size: 2.8rem; color: var(--hermes); margin-bottom: 1.2rem; display: block;
+        }
+        .hero-card h3, .card h3 { 
+            font-size: 1.1rem; margin: 0.5rem 0; font-weight: 500; letter-spacing: 2px; color: var(--white);
+        }
+        .hero-card p, .card p { 
+            font-size: 0.75rem; color: rgba(255, 255, 255, 0.5); margin: 0; line-height: 1.5;
+        }
+
+        /* --- 關於我們 --- */
+        .about-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 3rem; align-items: center; }
+        .about-text p { font-size: 1.1rem; line-height: 1.8; color: rgba(255,255,255,0.8); }
+        .cert-card { 
+            background: var(--navy-light); padding: 2.5rem; border-radius: 2px;
+            box-shadow: 15px 15px 0 var(--hermes); border: 1px solid rgba(255,255,255,0.05);
+        }
+        .cert-card h3 { color: var(--hermes); margin-bottom: 1.2rem; font-size: 1.3rem; }
+        .cert-card li { margin-bottom: 10px; font-size: 0.95rem; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 5px; list-style: none; }
+
+        /* --- 工程實績 --- */
+        /* 新增：歷年工程案名清單樣式 */
+        .project-list-box {
+            width: 100%; margin-bottom: 3rem; padding: 1.5rem; 
+            background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.05);
+        }
+        .project-list-grid {
+            display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 30px;
+        }
+        .project-list-item {
+            font-size: 1rem; color: rgba(255,255,255,0.8); display: flex; align-items: center;
+        }
+
+        .filter-buttons { margin-bottom: 2rem; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+        .filter-buttons button { 
+            padding: 8px 16px; border: 1px solid rgba(255,255,255,0.1); 
+            background: transparent; color: var(--white); cursor: pointer; font-size: 0.85rem; 
+        }
+        .filter-buttons button.active { background: var(--hermes); border-color: var(--hermes); }
+        
+        .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; min-height: 420px; width: 100%; }
+        .gallery-item { position: relative; overflow: hidden; aspect-ratio: 4/3; border: 1px solid rgba(255,255,255,0.1); cursor: pointer; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: 0.5s; }
+        .gallery-item:hover img { opacity: 1; transform: scale(1.05); }
+
+        .tag { 
+            position: absolute; bottom: 0; left: 0; width: 100%; 
+            background: linear-gradient(transparent, rgba(0,0,0,0.85)); 
+            color: var(--white); font-size: 0.8rem; text-align: center; 
+            padding: 20px 5px 8px; letter-spacing: 1px; pointer-events: none;
+        }
+
+        .pagination { display: flex; justify-content: center; gap: 12px; margin-top: 2.5rem; width: 100%; }
+        .pagination button {
+            background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.2); color: var(--white);
+            width: 40px; height: 40px; cursor: pointer; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;
+        }
+        .pagination button.active { background: var(--hermes); border-color: var(--hermes); }
+
+        /* --- 人才招募 --- */
+        .recruit-card { 
+            background: rgba(255,255,255,0.03); padding: 3.5rem; width: 100%; text-align: center;
+            border: 1px solid rgba(255,255,255,0.05); position: relative; box-sizing: border-box;
+        }
+        .recruit-card::before { content: ''; position: absolute; top:0; left:0; width: 5px; height: 100%; background: var(--hermes); }
+        .recruit-card h3 { color: var(--hermes); margin-bottom: 2rem; font-size: 1.8rem; }
+        .recruit-card a { color: var(--hermes); text-decoration: none; border-bottom: 1px solid var(--hermes); }
+
+        /* --- 聯絡我們 --- */
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; width: 100%; }
+        .contact-info { display: flex; flex-direction: column; justify-content: center; }
+        .contact-item { margin-bottom: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 10px; font-size: 0.95rem; }
+        .contact-item strong { color: var(--hermes); margin-right: 15px; display: inline-block; width: 70px; }
+        .qr-card img { max-width: 140px; border: 5px solid var(--white); margin-top: 15px; }
+
+        /* --- 手機版響應式 --- */
+        @media (max-width: 992px) {
+            .hero-services-grid, .services-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media (max-width: 768px) {
+            .about-grid, .contact-container { grid-template-columns: 1fr; }
+            .services-grid, .hero-services-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+            .section-title { font-size: 1.8rem; }
+            .nav-btn .zh { font-size: 0.75rem; }
+            .project-list-grid { grid-template-columns: 1fr; }
+        }
+
+        .hide { display: none !important; }
+        .lightbox { 
+            display: none; position: fixed; z-index: 2000; top: 0; left: 0; width: 100%; height: 100%; 
+            background: rgba(0,0,0,0.9); justify-content: center; align-items: center; cursor: pointer;
+        }
+        .lightbox-content { max-width: 90%; max-height: 80vh; object-fit: contain; border: 2px solid var(--white); cursor: default; }
+        footer { padding: 2rem; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); border-top: 1px solid rgba(255,255,255,0.05); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#home" class="nav-btn"><span class="zh">首頁</span><span class="line"></span><span class="en">Home</span></a>
+    <a href="#about" class="nav-btn"><span class="zh">關於我們</span><span class="line"></span><span class="en">About</span></a>
+    <a href="#services" class="nav-btn"><span class="zh">服務項目</span><span class="line"></span><span class="en">Services</span></a>
+    <a href="#projects" class="nav-btn"><span class="zh">工程實績</span><span class="line"></span><span class="en">Projects</span></a>
+    <a href="#news" class="nav-btn"><span class="zh">人才招募</span><span class="line"></span><span class="en">Recruit</span></a>
+    <a href="#contact-box" class="nav-btn"><span class="zh">聯絡我們</span><span class="line"></span><span class="en">Contact</span></a>
+</nav>
+
+<header id="home">
+    <div class="reveal hero-wrap">
+        <h1 title="建鋮工程有限公司"><span>建</span><span>鋮</span><span>工</span><span>程</span><span>有</span><span>限</span><span>公</span><span>司</span></h1>
+        <p class="en-name">
+            <span>J</span><span>I</span><span>A</span><span>N</span>&nbsp;<span>C</span><span>H</span><span>E</span><span>N</span><span>G</span>&nbsp;
+            <span>E</span><span>N</span><span>G</span><span>I</span><span>N</span><span>E</span><span>E</span><span>R</span><span>I</span><span>N</span><span>G</span>&nbsp;
+            <span>C</span><span>O</span><span>.</span><span>,</span>&nbsp;<span>L</span><span>T</span><span>D</span><span>.</span>
+        </p>
+
+        <div class="hero-services-grid">
+            <div class="hero-card" onclick="linkToProject('建築修繕')">
+                <span class="material-icons-outlined icon">home</span>
+                <h3>建築修繕</h3>
+                <p>老屋翻修、防水、外牆拉皮</p>
+            </div>
+            <div class="hero-card" onclick="linkToProject('水電工程')">
+                <span class="material-icons-outlined icon">bolt</span>
+                <h3>水電工程</h3>
+                <p>電力整合、專業水電修繕</p>
+            </div>
+            <div class="hero-card" onclick="linkToProject('景觀園藝')">
+                <span class="material-icons-outlined icon">park</span>
+                <h3>景觀園藝</h3>
+                <p>護坡、綠地維護、除草鋸樹</p>
+            </div>
+            <div class="hero-card" onclick="linkToProject('高空作業')">
+                <span class="material-icons-outlined icon">precision_manufacturing</span>
+                <h3>高空作業</h3>
+                <p>屋頂修繕、外牆清洗、防鳥網</p>
+            </div>
+            <div class="hero-card" onclick="linkToProject('其他工程')">
+                <span class="material-icons-outlined icon">handyman</span>
+                <h3>其他工程</h3>
+                <p>貨櫃屋、拆除、標線工程</p>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section id="about">
+    <div class="container reveal">
+        <div class="section-title-wrap"><h2 class="section-title">關於我們</h2><div class="title-line"></div></div>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>我們深信工程不單是結構的堆砌，更是工藝與安全的結合。深耕高雄多年，建鋮工程以專業技術為核心，提供從公共工程到私人空間的全方位建築營造專業技術服務。</p>
+<span class="material-icons-outlined" style="color: #E65427; font-size: 25px; vertical-align: middle;">warning</span>
+ <p>***『防詐騙聲明』***</p>
+「近日有不肖網路平台未經本公司同意，擅自冒用『建鋮工程』名義開設詢價網頁並轉介其他廠商報價。本公司特此聲明：本公司絕無在『任何網路平台』提供詢價服務。凡非經由本官方網站或官方聯絡電話洽談之工程，均與本公司無涉，特此提醒廣大業主注意，以防受騙。」
+           
+</div>
+
+            <div class="cert-card">
+                <h3>專業證照與資格</h3>
+                <li>• 土木包工業 土C字第C90768號</li>
+                <li>• 營造業工地主任 / 公共工程品管人員</li>
+                <li>• 室內配線 (屋內裝修) 乙級證照</li>
+                <li>• 自來水配管 / 工業配線 專業資格</li>
+                <li>• 高空工作車操作合格人員</li>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <div class="container reveal">
+        <div class="section-title-wrap"><h2 class="section-title">服務項目</h2><div class="title-line"></div></div>
+        <div class="services-grid">
+            <div class="card" onclick="linkToProject('建築修繕')">
+                <span class="material-icons-outlined icon">home</span>
+                <h3>建築修繕</h3>
+                <p>老屋翻修、防水、外牆拉皮</p>
+            </div>            
+            <div class="card" onclick="linkToProject('水電工程')">
+                <span class="material-icons-outlined icon">bolt</span>
+                <h3>水電工程</h3>
+                <p>電力整合、專業水電修繕</p>
+            </div>
+            <div class="card" onclick="linkToProject('景觀園藝')">
+                <span class="material-icons-outlined icon">park</span>
+                <h3>景觀園藝</h3>
+                <p>護坡、綠地維護、除草鋸樹</p>
+            </div>
+            <div class="card" onclick="linkToProject('高空作業')">
+                <span class="material-icons-outlined icon">precision_manufacturing</span>
+                <h3>高空作業</h3>
+                <p>屋頂修繕、外牆清洗、防鳥網</p>
+            </div>
+            <div class="card" onclick="linkToProject('其他工程')">
+                <span class="material-icons-outlined icon">handyman</span>
+                <h3>其他工程</h3>
+                <p>貨櫃屋、拆除、標線工程</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container reveal">
+        <div class="section-title-wrap"><h2 class="section-title">工程實績</h2><div class="title-line"></div></div>
+        
+        <div class="project-list-box">
+            <div class="project-list-grid">
+                <div class="project-list-item"><li>111年度中山大學宿舍維修</li></div>
+                <div class="project-list-item"><li>112年度高雄港全區辦公室及廁所水電修繕工程</li></div>
+                <div class="project-list-item"><li>113年度高雄港全區辦公室及廁所水電修繕工程</li></div>
+                <div class="project-list-item"><li>114年度高雄港全區辦公室及廁所水電修繕工程</li></div>
+                <div class="project-list-item"><li>高雄港倉4庫新增分電表及電力線改接等工程</li></div>
+                <div class="project-list-item"><li>高雄港停車格標線案</li></div>
+                <div class="project-list-item"><li>高雄壽山東南側外來種移除及復育案</li></div>
+                <div class="project-list-item"><li>七賢路高雄港牌樓屋簷脊獸修繕工程</li></div>
+                <div class="project-list-item"><li>高雄市鼓山區清潔隊備勤貨櫃屋建置案</li></div>
+                <div class="project-list-item"><li>高雄市鼓山區清潔隊簡易廁所建置</li></div>
+                <div class="project-list-item"><li>高雄市鳳山北區清潔隊貨櫃拆遷移設案</li></div>
+                <div class="project-list-item"><li>115年南區第二測量隊高雄前金辦公室水電修繕</li></div>
+                <div class="project-list-item"><li>貨櫃式廁所建置採購案</li></div>
+                <div class="project-list-item"><li>三民西區清潔隊貨櫃辦公室及人員休息室修繕案</li></div>
+                <div class="project-list-item"><li>高雄前金辦公室廚房暨戶外空間修繕案</li></div>
+                <div class="project-list-item"><li>115年測量隊隊部辦公室防水修繕採購案</li></div>
+            </div>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="active" data-filter="all">全部</button>
+            <button data-filter="建築修繕">建築修繕</button>
+            <button data-filter="水電工程">水電工程</button>
+            <button data-filter="景觀園藝">景觀園藝</button>
+            <button data-filter="高空作業">高空作業</button>
+            <button data-filter="其他工程">其他工程</button>
+        </div>
+        
+        <div class="gallery" id="projectGallery">
+            <div class="gallery-item" data-category="建築修繕"><img src="外牆拉皮.jpg" alt="高雄-外牆拉皮--建鋮工程"><span class="tag">外牆拉皮</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="老屋翻修2.jpg" alt="高雄-老屋翻修-建築修繕-建鋮工程"><span class="tag">老屋翻修</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="老屋翻修3.jpg" alt="高雄-老屋翻修-老屋翻新-建鋮工程"><span class="tag">老屋翻修</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="老屋翻修4.jpg" alt="高雄-老宅翻修-老宅翻新-建鋮工程"><span class="tag">老屋翻修</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="廁所修繕1.jpg" alt="高雄-老屋更新-建築修繕-廁所修改-廁所翻新-建鋮工程"><span class="tag">廁所翻修</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="廁所修繕2.jpg" alt="高雄-老宅更新-建築修繕-廁所修改-廁所翻新-建鋮工程"><span class="tag">廁所翻修</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="廁所修繕3.jpg" alt="高雄-老屋翻修-PVC天花板-廁所修改-廁所翻新-建鋮工程"><span class="tag">廁所翻修</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="廁所修繕4.jpg" alt="高雄-廁所翻修-建築修繕-廁所修繕-廁所翻修-建鋮工程"><span class="tag">廁所翻修</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="廁所修繕5.jpg" alt="高雄-廁所翻新-導擺隔間-廁所修繕-廁所翻修-建鋮工程"><span class="tag">導擺隔間</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="廁所修繕6.jpg" alt="高雄-廁所更新-導擺隔間-廁所更新-廁所更新-建鋮工程"><span class="tag">導擺隔間</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="廁所修繕7.jpg" alt="高雄-老屋翻修-PVC天花板-廁所修改-廁所翻新-建鋮工程"><span class="tag">PVC天花板</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="老屋翻修5.jpg" alt="高雄-老宅翻新-建築修繕-建鋮工程"><span class="tag">金屬企口板</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="屋頂防水工程.jpg" alt="高雄-屋頂防水-老屋翻新-頂樓防水-抗裂網-建鋮工程"><span class="tag">防水工程</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="化糞池1.jpg" alt="高雄-老屋翻新-化糞池-廁所翻新-建鋮工程"><span class="tag">新設化糞池</span></div>  
+            <div class="gallery-item" data-category="建築修繕"><img src="拆除工程.jpg" alt="高雄-老屋翻新-拆除-廢棄物清除-建鋮工程"><span class="tag">拆除工程</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="除工程2.jpg" alt="高雄-建物拆除-拆除-廢棄物清運-怪手拆除"><span class="tag">拆除工程</span></div>    
+            <div class="gallery-item" data-category="建築修繕"><img src="除工程3.jpg" alt="高雄-建物拆除-拆除-廢棄物清運-怪手拆除"><span class="tag">拆除工程</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="裝潢拆除1.jpg" alt="高雄-老屋翻新-建築修繕裝潢拆除--建鋮工程"><span class="tag">裝潢拆除</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="壁紙撕除.jpg" alt="高雄-壁紙撕除工程-建鋮工程"><span class="tag">壁紙撕除作業</span></div>
+            <div class="gallery-item" data-category="建築修繕"><img src="室內裝潢拆除.jpg" alt="高雄-室內裝潢拆除-建鋮工程"><span class="tag">室內裝潢拆除清運</span></div>
+            <div class="gallery-item" data-category="水電工程"><img src="室內電線抽換.jpg" alt="高雄-電線汰換-電線抽換-換電線"><span class="tag">電線抽換</span></div>
+            <div class="gallery-item" data-category="水電工程"><img src="低壓電源線路改接.jpg" alt="高雄-電力整合-電線抽換-建鋮工程"><span class="tag">電源線路改接</span></div>
+            <div class="gallery-item" data-category="水電工程"><img src="電線抽換1.jpg" alt="高雄-電線抽換-配電盤更換-室內換線"><span class="tag">配電盤汰換</span></div>          
+            <div class="gallery-item" data-category="水電工程"><img src="增設分電表.jpg" alt="高雄增設分電表水電工程-建鋮工程"><span class="tag">增設分電表</span></div>
+            <div class="gallery-item" data-category="水電工程"><img src="路燈拆卸安裝.jpg" alt="高雄路燈拆卸安裝-建鋮工程"><span class="tag">路燈拆卸安裝</span></div>
+            <div class="gallery-item" data-category="景觀園藝"><img src="植生網鋪設.jpg" alt="高雄植生網鋪設-建鋮工程"><span class="tag">植生網鋪設</span></div>
+            <div class="gallery-item" data-category="景觀園藝"><img src="植生網鋪設2.jpg" alt="高雄植生網鋪設-建鋮工程"><span class="tag">格柵網</span></div>
+            <div class="gallery-item" data-category="景觀園藝"><img src="草仔噴塗.jpg" alt="高雄草仔噴塗-建鋮工程"><span class="tag">草仔噴塗</span></div>
+            <div class="gallery-item" data-category="景觀園藝"><img src="草仔復育.jpg" alt="高雄草仔復育-建鋮工程"><span class="tag">草仔復育</span></div>
+            <div class="gallery-item" data-category="景觀園藝"><img src="草仔灑水養護.jpg" alt="高雄草仔灑水養護-建鋮工程"><span class="tag">草仔灑水養護</span></div>
+            <div class="gallery-item" data-category="景觀園藝"><img src="山坡地護坡.jpg" alt="高雄山坡地護坡景觀工程-建鋮工程"><span class="tag">山坡地護坡</span></div>
+            <div class="gallery-item" data-category="景觀園藝"><img src="草皮維護.jpg" alt="高雄綠地草皮維護園藝-建鋮工程"><span class="tag">草皮維護管理</span></div>
+            <div class="gallery-item" data-category="景觀園藝"><img src="樹枝修枝移除.jpg" alt="高雄鋸樹修剪園藝工程-建鋮工程"><span class="tag">路樹修剪－鋸樹修剪</span></div>
+            <div class="gallery-item" data-category="高空作業"><img src="外牆清洗.jpg" alt="高雄大樓外牆清洗高空作業-建鋮工程"><span class="tag">大樓外牆清洗</span></div>
+            <div class="gallery-item" data-category="高空作業"><img src="防鳥網架設.jpg" alt="高雄專業防鳥網架設高空作業-建鋮工程"><span class="tag">防鳥網架設</span></div>
+            <div class="gallery-item" data-category="高空作業"><img src="琉璃瓦修繕.jpg" alt="高雄屋頂琉璃瓦修繕工程-建鋮工程"><span class="tag">屋頂琉璃瓦修繕</span></div>
+            <div class="gallery-item" data-category="其他工程"><img src="地坪修繕.jpg" alt="高雄地坪修繕-樹根挖除-建鋮工程"><span class="tag">地坪修繕</span></div>
+            <div class="gallery-item" data-category="其他工程"><img src="貨櫃屋建置.jpg" alt="高雄客製化貨櫃屋建置-建鋮工程"><span class="tag">貨櫃屋</span></div>
+            <div class="gallery-item" data-category="其他工程"><img src="貨櫃廁所建置.jpg" alt="高雄貨櫃廁所規劃工程-貨櫃屋-建鋮工程"><span class="tag">貨櫃廁所</span></div>
+            <div class="gallery-item" data-category="其他工程"><img src="貨櫃廁所建置2.jpg" alt="高雄貨櫃廁所-貨櫃改裝-建鋮工程"><span class="tag">貨櫃廁所</span></div>
+            <div class="gallery-item" data-category="其他工程"><img src="停車格標線1.jpg" alt="高雄停車格標線工程-建鋮工程"><span class="tag">停車格標線工程</span></div>
+            <div class="gallery-item" data-category="其他工程"><img src="停車格標線2.jpg" alt="高雄停車格標線工程-標線-建鋮工程"><span class="tag">停車格標線工程</span></div>
+            <div class="gallery-item" data-category="其他工程"><img src="採光罩汰換.jpg" alt="高雄採光罩-PC採光罩-建鋮工程"><span class="tag">採光罩汰換</span></div>
+        </div>
+        <div class="pagination" id="pagination"></div>
+    </div>
+</section>
+
+<section id="news">
+    <div class="container reveal">
+        <div class="section-title-wrap"><h2 class="section-title">人才招募</h2><div class="title-line"></div></div>
+        <div class="recruit-card">
+           <h3>🛠️ 工程團隊擴編招募中 🛠️</h3>
+           <p>歡迎具備水電、營建、工務經驗的夥伴加入！</p>
+           <p><strong>薪資範圍：</strong> 月薪 36,000 ~ 52,000 元</p>
+           <p>詳細資訊請參閱 <a href="https://www.1111.com.tw/corp/73561001/" target="_blank">1111人力銀行</a></p>
+           <p>或請直接<a href="https://line.me/ti/p/@391ihpfb" target="_blank" style="color:var(--hermes)">點我加入官方Line</a> ，直接與我們聯繫!</p>
+        </div>
+    </div>
+</section>
+
+<div id="contact-box">
+    <div class="contact-container reveal">
+        <div class="contact-info">
+            <div class="section-title-wrap"><h2 class="section-title">聯絡我們</h2><div class="title-line"></div></div>
+            <div class="contact-item"><strong>地址</strong> 高雄市前金區自強一路22號3樓之1</div>
+            <div class="contact-item"><strong>電話</strong> 07-398-5633</div>
+            <div class="contact-item"><strong>Email</strong> jiancheng.service@gmail.com</div>
+            <div class="contact-item"><strong>LINE</strong> <a href="https://line.me/ti/p/@391ihpfb" target="_blank" style="color:var(--hermes)">官方諮詢</a></div>
+        </div>
+        <div class="qr-card" style="text-align:center">
+            <img src="line-qrcode.png" alt="建鋮工程 LINE">
+        </div>
+    </div>
+</div>
+
+<footer><p>© 2026 建鋮工程有限公司 JIAN CHENG ENGINEERING. ALL RIGHTS RESERVED.</p></footer>
+
+<div class="lightbox" id="lightbox">
+    <img class="lightbox-content" id="lightboxImg" onclick="event.stopPropagation()">
+</div>
+
+<script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    const getItemsPerPage = () => window.innerWidth <= 768 ? 6 : 8; 
+    let currentPage = 1;
+    let currentFilter = 'all';
+    const allItems = Array.from(document.querySelectorAll('.gallery-item'));
+
+    function updateGallery(shouldScroll = false) {
+        const itemsPerPage = getItemsPerPage();
+        const filteredItems = allItems.filter(item => 
+            currentFilter === 'all' || item.getAttribute('data-category') === currentFilter
+        );
+        const totalPages = Math.ceil(filteredItems.length / itemsPerPage);
+        if (currentPage > totalPages) currentPage = 1;
+
+        allItems.forEach(item => item.classList.add('hide'));
+        const start = (currentPage - 1) * itemsPerPage;
+        const end = start + itemsPerPage;
+        filteredItems.slice(start, end).forEach(item => item.classList.remove('hide'));
+        renderPagination(totalPages);
+
+        if (shouldScroll) {
+            const projectSection = document.getElementById('projects');
+            window.scrollTo({ top: projectSection.offsetTop - 80, behavior: 'smooth' });
+        }
+    }
+
+    function renderPagination(totalPages) {
+        const paginationContainer = document.getElementById('pagination');
+        paginationContainer.innerHTML = '';
+        if (totalPages <= 1) return;
+        for (let i = 1; i <= totalPages; i++) {
+            const btn = document.createElement('button');
+            btn.innerText = i;
+            if (i === currentPage) btn.classList.add('active');
+            btn.onclick = () => { currentPage = i; updateGallery(true); };
+            paginationContainer.appendChild(btn);
+        }
+    }
+
+    document.querySelectorAll('.filter-buttons button').forEach(button => {
+        button.addEventListener('click', () => {
+            currentFilter = button.getAttribute('data-filter');
+            currentPage = 1;
+            document.querySelectorAll('.filter-buttons button').forEach(b => b.classList.remove('active'));
+            button.classList.add('active');
+            updateGallery();
+        });
+    });
+
+    function linkToProject(cat) {
+        currentFilter = cat;
+        currentPage = 1;
+        document.querySelectorAll('.filter-buttons button').forEach(b => {
+            b.classList.toggle('active', b.getAttribute('data-filter') === cat);
+        });
+        updateGallery(true);
+    }
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    document.querySelectorAll('.gallery-item img').forEach(img => {
+        img.addEventListener('click', (e) => {
+            e.stopPropagation();
+            lightbox.style.display = 'flex';
+            lightboxImg.src = img.src;
+        });
+    });
+    lightbox.addEventListener('click', () => { lightbox.style.display = 'none'; });
+
+    window.addEventListener('resize', updateGallery);
+    updateGallery();
+</script>
+
+</body>
+</html>
